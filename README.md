@@ -21,7 +21,7 @@ I focus on **Application Security (AppSec)** and **Identity & Access Management 
 ---
 
 ### 📌 Featured Projects
-- **[Expense-Tracker-Project](https://github.com/Arpita09Verma/Expense-Tracker-Project):** Personal finance tracker with budgeting, recurring expenses, data exports, and token/2FA authentication.
+- **[Expense-Tracker-Project](https://github.com/Arpita09Verma/Expense-Tracker):** Personal finance tracker with budgeting, recurring expenses, data exports, and token/2FA authentication.
 - **[AI-for-IoT-Smart-Energy-Consumption-Prediction](https://github.com/Arpita09Verma/AI-for-IoT-Smart-Energy-Consumption-Prediction):** Machine learning pipeline analyzing and forecasting smart IoT energy usage.
 - **[task-manager](https://github.com/Arpita09Verma/task-manager):** Command-line task management utility built in Python.
 
